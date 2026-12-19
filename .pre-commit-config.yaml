@@ -39,7 +39,7 @@ repos:
       # - id: go-version-consistency
 
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.17.6
+    rev: v0.17.7
     hooks:
       # Adding a set of rules to ruff check to match pyupgrade rules
       - id: ruff-check
@@ -50,11 +50,11 @@ repos:
       - id: ruff-format
 
   - repo: https://github.com/AleksaC/hadolint-py
-    rev: v2.15.1
+    rev: v2.16.1
     hooks:
       - id: hadolint
 
   - repo: https://github.com/renovatebot/pre-commit-hooks
-    rev: 45.25.3
+    rev: 45.38.0
     hooks:
       - id: renovate-config-validator
